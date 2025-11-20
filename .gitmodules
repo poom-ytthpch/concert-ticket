@@ -1,0 +1,6 @@
+[submodule "concert-ticket-frontend"]
+	path = concert-ticket-frontend
+	url = https://github.com/poom-ytthpch/concert-ticket-frontend.git
+[submodule "concert-ticket-backend"]
+	path = concert-ticket-backend
+	url = https://github.com/poom-ytthpch/concert-ticket-backend.git
