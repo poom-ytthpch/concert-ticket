@@ -21,10 +21,6 @@ concert-ticket/
 ├─ concert-ticket-backend/     # NestJS backend
 └─ README.md                   # This file
 ```
-## Acknowledgements
-
- - [SonarQube](https://codinggun.com/sonarqube/sonar-scanner/)
- - [UseEffectOnce](https://gist.github.com/SaKKo/9b00e2b5f0739f1e5f8cf094d34b2d5c)
 
 ## Features
 * Browse upcoming concerts
@@ -106,3 +102,9 @@ To run tests, run the following command
  sonar-scanner
 ```
 
+## Acknowledgements
+This project is inspired and supported by various great tools and communities. Special thanks to:
+ - [NestJS](https://nestjs.com/) NestJS Framework – For providing a clean, structured, and production-ready architecture
+ - [Next.js](https://nextjs.org/) Next.js Framework – For its powerful SSR/SSG capabilities and modern web development experience
+ - [SonarQube](https://codinggun.com/sonarqube/sonar-scanner/) SonarQube – For enabling high-quality code through powerful static analysis tools
+ - [UseEffectOnce](https://gist.github.com/SaKKo/9b00e2b5f0739f1e5f8cf094d34b2d5c) UseEffectOnce Hook Idea – Originally from frontend development but helpful in improving overall workflow
